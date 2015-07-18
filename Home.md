@@ -3,4 +3,5 @@ This repo contains the code to build the Development Tracker using an open publi
 ## Getting Started ##
 [Setting up with Sinatra](https://github.com/DFID/devtracker-from-api/wiki/Setting-up-with-Sinatra)
 
-### Wiring up the dynamic pages to the API ###
+## Working practices ##
+Remember to follow the usual [git workflow](https://github.com/DFID/aid-platform-beta/wiki/Git-workflow)
