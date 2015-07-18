@@ -27,12 +27,11 @@ Clone the GitHub code into a folder of your choice.
 ### Step 5: Install the Ruby dependencies
 This will pick up the Ruby dependencies from our Gemfile.
 
-`cd devtracker-from-api
-rbenv local 2.2.2 #set the ruby version to 2.2.2
+    cd devtracker-from-api
+    rbenv local 2.2.2 #set the ruby version to 2.2.2
 
-cd site
-bundle install #installs all the gemfiles needed
-`
+    cd site
+    bundle install #installs all the gemfiles needed
 
 ### Step 6: Run the app in Sinatra
 Either
