@@ -30,6 +30,10 @@ Step 4: Install Devtracker-API
 
     cd devtracker-from-api/site
 
+    #set the site to use ruby 2.2.2
+    rbenv local 2.2.2
+
+    #install the gems from the Gemfile
     bundle install
 
 Step 5: Start DevTracker-API
