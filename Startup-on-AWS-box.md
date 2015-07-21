@@ -3,15 +3,15 @@ On a fresh Ubuntu box on AWS....
 1. Update the box and install essentials (git, dev tools, bundler)
 
     sudo apt-get update
-
-    sudo apt-get install build-essential
-
-    sudo apt-get install git
-
-    sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev
-
-    sudo apt-get install ruby-dev
     
+    sudo apt-get install build-essential
+    
+    sudo apt-get install git
+    
+    sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev
+    
+    sudo apt-get install ruby-dev
+        
     gem install bundler
 
 2. Install rbenv and ruby-build (allows `rbenv install...`)
