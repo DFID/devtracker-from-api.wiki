@@ -1,7 +1,7 @@
 This repo contains the code to build the Development Tracker using an open public API.
 
 ## Getting Started ##
-[Setting up with Sinatra](Setting-up-with-Sinatra)
+[Setting up with Sinatra and DevTracker-API](Startup-on-a-new-Ubuntu-box)
 
 [How it works](How-it-works)
 
