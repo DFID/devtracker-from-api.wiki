@@ -1,5 +1,12 @@
 ## Architecture questions ##
 
+### Overall architecture ###
+1. Is Sinatra a good fit for what we are trying to achieve? Building a dynamic site based on an open public API
+1. Error handling for API fails
+
+### Testing ###
+1. How to do unit tests in Sinatra
+
 ### Production deployment ###
 1. Creating a Puppet build for deployment to production
 1. Running Sinatra in production
