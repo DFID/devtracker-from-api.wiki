@@ -31,6 +31,7 @@ Step 3: Install Ruby 2.2.2
     rbenv install 2.2.2
 
 Step 4: Install Devtracker-API
+
     git clone https://github.com/DFID/devtracker-from-api.git
 
     cd devtracker-from-api/site
