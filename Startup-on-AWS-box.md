@@ -21,6 +21,11 @@ Step 2: Install rbenv and ruby-build (allows `rbenv install...`)
 
     git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
+Step2a: If you already have rbenv and ruby-build, run these commands to update ruby-build 
+
+    cd ~/.rbenv/plugins/ruby-build
+    git pull
+
 Step 3: Install Ruby 2.2.2
 
     rbenv install 2.2.2
@@ -126,4 +131,3 @@ ls
    78  sudo ruby devtracker.rb -o 0.0.0.0 -p 80
    79  sudo ruby devtracker.rb -o 0.0.0.0 -p 80 &
    80  history
-
