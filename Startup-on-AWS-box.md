@@ -29,6 +29,7 @@ Step2a: If you already have rbenv and ruby-build, run these commands to update r
 Step 3: Install Ruby 2.2.2
 
     rbenv install 2.2.2
+    cd
 
 Step 4: Install Devtracker-API
 
@@ -43,6 +44,7 @@ Step 4: Install Devtracker-API
     bundle install
 
 Step 5: Start DevTracker-API
+    
     ruby devtracker.rb
     
     #or if you want it on port 80 and as a background process....
