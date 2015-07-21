@@ -1,49 +1,44 @@
 On a fresh Ubuntu box on AWS....
 
-Update the box and install essentials
-`sudo apt-get update`
+1. Update the box and install essentials (git, dev tools, bundler)
 
-`sudo apt-get install build-essential`
+    sudo apt-get update
 
-Install git
-`sudo apt-get install git`
+    sudo apt-get install build-essential
 
-Install rbenv and ruby-build (allows `rbenv install...`)
-`git clone https://github.com/sstephenson/rbenv.git ~/.rbenv`
+    sudo apt-get install git
 
-or
+    sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev
 
-`sudo apt-get install rbenv`
+    sudo apt-get install ruby-dev
+    
+    gem install bundler
 
-`git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
+2. Install rbenv and ruby-build (allows `rbenv install...`)
 
-Install Ruby 2.2.2
-`rbenv install 2.2.2`
+    git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 
-Install ruby-dev
-sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev
+    git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
-sudo apt-get install ruby-dev
-gem install bundler
+3. Install Ruby 2.2.2
+    rbenv install 2.2.2
 
-bundle install
+4. Install Devtracker-API
+    git clone https://github.com/DFID/devtracker-from-api.git
 
-Install Devtracker-API
-`git clone https://github.com/DFID/devtracker-from-api.git`
+    cd devtracker-from-api/site
 
+    bundle install
 
-sudo ruby devtracker.rb -o 0.0.0.0 -p 80 &
-
-
-
-
+5. Start DevTracker-API
+    ruby devtracker.rb
+    
+    #or if you want it on port 80 and as a background process....
+    ruby devtracker.rb -o 0.0.0.0 -p 80 &
 
 
 
-
-
-
-
+## History from John's machine !
 
 ls
     2  pwd
@@ -125,5 +120,4 @@ ls
    78  sudo ruby devtracker.rb -o 0.0.0.0 -p 80
    79  sudo ruby devtracker.rb -o 0.0.0.0 -p 80 &
    80  history
-
 
