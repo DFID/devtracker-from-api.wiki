@@ -22,6 +22,7 @@ Step 2: Install rbenv and ruby-build (allows `rbenv install...`)
     git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
 Step 3: Install Ruby 2.2.2
+
     rbenv install 2.2.2
 
 Step 4: Install Devtracker-API
