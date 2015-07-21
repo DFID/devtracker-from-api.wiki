@@ -1,7 +1,6 @@
 On a fresh Ubuntu box on AWS....
 
-1. Update the box and install essentials (git, dev tools, bundler)
-
+Step 1: Update the box and install essentials (git, dev tools, bundler)
 
      sudo apt-get update 
 
@@ -16,23 +15,23 @@ On a fresh Ubuntu box on AWS....
      gem install bundler
 
 
-2. Install rbenv and ruby-build (allows `rbenv install...`)
+Step 2: Install rbenv and ruby-build (allows `rbenv install...`)
 
     git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 
     git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
-3. Install Ruby 2.2.2
+Step 3: Install Ruby 2.2.2
     rbenv install 2.2.2
 
-4. Install Devtracker-API
+Step 4: Install Devtracker-API
     git clone https://github.com/DFID/devtracker-from-api.git
 
     cd devtracker-from-api/site
 
     bundle install
 
-5. Start DevTracker-API
+Step 5: Start DevTracker-API
     ruby devtracker.rb
     
     #or if you want it on port 80 and as a background process....
