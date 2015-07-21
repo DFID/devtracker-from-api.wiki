@@ -1,4 +1,4 @@
-On a fresh Ubuntu box on AWS....
+On a fresh Ubuntu box (either locally on on AWS)....
 
 Step 1: Update the box and install essentials (git, dev tools, bundler)
 
@@ -21,17 +21,17 @@ Step 2: Install rbenv and ruby-build (allows `rbenv install...`)
 
     git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
-Step2a: If you already have rbenv and ruby-build, run these commands to update ruby-build 
+Step 2a: If you already have rbenv and ruby-build, run these commands to update ruby-build to the latest version (so that it can access ruby 2.2.2)
 
     cd ~/.rbenv/plugins/ruby-build
     git pull
+    cd
 
 Step 3: Install Ruby 2.2.2
 
     rbenv install 2.2.2
-    cd
 
-Step 4: Install Devtracker-API
+Step 4: Install Devtracker-API from GitHub
 
     git clone https://github.com/DFID/devtracker-from-api.git
 
@@ -46,10 +46,15 @@ Step 4: Install Devtracker-API
 Step 5: Start DevTracker-API
     
     ruby devtracker.rb
-    
-    #or if you want it on port 80 and as a background process....
+
+Alternative ways of starting DevTracker-API 
+
+    #on port 80 and as a background process 
     ruby devtracker.rb -o 0.0.0.0 -p 80 &
 
+    #using rerun to have automatic restart when you are developing
+    gem install rerun
+    rerun 'ruby devtracker.rb'
 
 
 ## History from John's machine !
