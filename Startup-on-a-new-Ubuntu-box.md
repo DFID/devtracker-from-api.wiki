@@ -12,8 +12,6 @@ Step 1: Update the box and install essentials (git, dev tools, bundler)
 
      sudo apt-get install ruby-dev     
 
-     gem install bundler
-
 
 Step 2: Install rbenv and ruby-build (allows `rbenv install...`)
 
@@ -41,6 +39,7 @@ Step 4: Install Devtracker-API from GitHub
     rbenv local 2.2.2
 
     #install the gems from the Gemfile
+    gem install bundler
     bundle install
 
 Step 5: Start DevTracker-API
