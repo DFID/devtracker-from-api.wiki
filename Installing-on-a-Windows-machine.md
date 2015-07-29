@@ -1,4 +1,4 @@
-_Note: this install works if you are on the physical network, not on the VPN._
+_Note: this install works if you are on the physical network, but not on the VPN._
 
 ##Installing on Windows
 
@@ -10,6 +10,8 @@ Add Ruby to your PATH variable manually:
 
     echo %PATH%
     set PATH = C:\Ruby22\bin;%PATH%
+
+To add Ruby to your PATH permanently, then [follow these instructions](http://www.computerhope.com/issues/ch000549.htm#windows7). 
 
 Step 2: Download the code for DevTracker-API
 
@@ -34,7 +36,6 @@ Step 4: Run the application
     ruby devtracker.rb
 
 
-   
 ## Note: Bundler/Gemfile issue
 
 If you try
@@ -48,7 +49,13 @@ You get an error message:
     ERROR:  Error installing json:
             ERROR: Failed to build gem native extension
 
-I tried installing the [Ruby DevKit](https://github.com/oneclick/rubyinstaller/wiki/development-kit)
+I tried following the instructions to install the [Ruby DevKit](https://github.com/oneclick/rubyinstaller/wiki/development-kit)
+
+But the only workaround is to use the json_pure gem instead of the json gem.
+
+    gem install json_pure
+
+I need to work out how to update the Gemfile and Gemfile_lock to reflect this.
  
 
     
