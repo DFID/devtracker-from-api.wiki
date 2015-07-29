@@ -15,7 +15,9 @@ To add Ruby to your PATH permanently, then [follow these instructions](http://ww
 
 Step 2: Download the code for DevTracker-API
 
-If git is setup, do a clone, otherwise download and unzip from https://github.com/DFID/devtracker-from-api
+If git is setup, do a clone, otherwise download and unzip from https://github.com/DFID/devtracker-from-api.
+
+Rename your folder to `devtracker-from-api` if it is not already that name.
 
 Step 3: Install the Ruby gems needed
 
