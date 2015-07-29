@@ -56,6 +56,12 @@ But the only workaround is to use the json_pure gem instead of the json gem.
     gem install json_pure
 
 I need to work out how to update the Gemfile and Gemfile_lock to reflect this.
+
+
+##Remaining challenge: Git workflow
+
+How to get git commands working in the command line....
+
  
 
     
