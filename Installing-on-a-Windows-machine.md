@@ -1,5 +1,7 @@
 _Note: this install works if you are on the physical network, not on the VPN._
 
+##Installing on Windows
+
 Step 1: Install Ruby
 
 Use [Ruby Installer](http://rubyinstaller.org/downloads/) to install Ruby 2.2.2 on your machine.
@@ -33,7 +35,7 @@ Step 4: Run the application
 
 
    
-Note: Bundler/Gemfile issue
+## Note: Bundler/Gemfile issue
 
 If you try
 
