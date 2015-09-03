@@ -15,3 +15,7 @@ Test version working on John's AWS server: [http://52.5.238.61/projects/GB-1-202
 
 ## Working practices ##
 Remember to follow the usual [git workflow](https://github.com/DFID/aid-platform-beta/wiki/Git-workflow)
+
+## API Call List ##
+
+The API calls that need to be made from each page of the application are contained within a [google doc] (https://drive.google.com/open?id=198rRAZXctXO6NuzLrgvE_6tXUQ1jCneGT-yJZyA2vF8).
