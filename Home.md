@@ -7,11 +7,16 @@ This repo contains the code to build the Development Tracker using an open publi
 
 [How it works](How-it-works)
 
-## Try it out ##
-Test version working on John's AWS server: [http://52.5.238.61/projects/GB-1-202045](http://52.5.238.61/projects/GB-1-202045) although for some reason the static (public) assets like js and stylesheets are not accessible on some browsers.
+## Do this first (on a Dev machine) ##
+You will need to redirect the API variable on your dev machine when you first download the code.
 
-## Do some mini-challenges##
-[Mini-challenges](Mini-challenges!)
+In `devtracker.rb`, comment out the Server machine line and uncomment the Developer machine line as below:
+
+    # Developer Machine: set global settings
+    set :oipa_api_url, 'http://dfid-oipa.zz-clients.net/api/'
+
+    # Server Machine: set global settings
+    #set :oipa_api_url, 'http://127.0.0.1:6081/api/'
 
 ## Working practices ##
 Remember to follow the usual [git workflow](https://github.com/DFID/aid-platform-beta/wiki/Git-workflow)
