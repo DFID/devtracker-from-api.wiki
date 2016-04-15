@@ -55,6 +55,8 @@ Step 4: Install Devtracker-API from GitHub
     bundle install
 
 Step 5: Start DevTracker-API
+
+[Edit your devtracker.rb](https://github.com/DFID/devtracker-from-api/wiki#do-this-first-on-a-dev-machine) to use locals
     
     ruby devtracker.rb
 
