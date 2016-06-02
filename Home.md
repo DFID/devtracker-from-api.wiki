@@ -7,6 +7,8 @@ This repo contains the code to build the Development Tracker using an open publi
 
 [How it works](How-it-works)
 
+[High Level Architecture](High-level-architecture)
+
 ## Do this first (on a Dev machine) ##
 You will need to redirect the API variable on your dev machine when you first download the code.
 
