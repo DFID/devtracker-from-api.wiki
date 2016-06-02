@@ -14,7 +14,11 @@ The major challenges we faced in adapting the API were mainly due to the fact th
 OIPA returns IATI data in JSON format, which is easily consumed by the Ruby Sinatra application.  
 
 ## Ruby Sinatra application (this repo)
-The core of DevTracker is a [Ruby](https://www.ruby-lang.org/en/) application built using the [Sinatra](http://www.sinatrarb.com/) lightweight framework. Ruby gems permit parsing of the JSON feed from the OIPA API and the Sinatra framework provides the Embedded Ruby (ERB) templating system to build the dynamic web pages that make up DevTracker. 
+The core of DevTracker is a [Ruby](https://www.ruby-lang.org/en/) application built using the [Sinatra](http://www.sinatrarb.com/) lightweight framework. Ruby gems permit parsing of the JSON feed from the OIPA API.
+
+The Sinatra framework provides the Embedded Ruby (ERB) templating system to build the dynamic web pages that make up DevTracker.
+
+Some static content not available through IATI (e.g. country descriptions) are held in separate JSON files and accessed in the ERB page templates. 
 
 ## Front-end Javascript components (this repo)
 Javascript is used in the front end to support the following functions:
