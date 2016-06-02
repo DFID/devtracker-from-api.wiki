@@ -5,4 +5,4 @@ Development Tracker has the following key components:
 * Javascript on the front end to support AJAX queries
 
 ## Open public API
-The open public API is provided for DevTracker by Zimmerman & Zimmerman in Amsterdam.  
+The open public API is provided for DevTracker by [Zimmerman & Zimmerman](https://zimmermanzimmerman.nl) in Amsterdam.  
