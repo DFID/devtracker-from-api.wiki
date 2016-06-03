@@ -45,6 +45,7 @@ Javascript is used in the front end to support the following functions:
 Running a live version of DevTracker has the following architectural components (which are not available in this repo, for obvious reasons)
 * A Varnish cache between the Sinatra app and the API, to improve performance.
 * Continuous Integration to support easy deployment
+* RSS feed provides information to an email subscriber service
 
 # Further reading
 See a short [blog post on the new DevTracker architecture](https://medium.com/@johnthegeo/a-different-development-tracker-fd7eddefcf32#.73mxxpesq).
