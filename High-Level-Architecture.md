@@ -4,6 +4,8 @@ Development Tracker has the following key components:
 * a Ruby Sinatra application that consumes the API and serves HTML pages
 * Javascript on the front end to support AJAX queries
 
+![High level architecture diagram](https://raw.githubusercontent.com/DFID/devtracker-from-api/master/devTrackerArchitecture.png)
+
 ## Open public API (consumed by DevTracker)
 The open public API is provided for DevTracker by [Zimmerman & Zimmerman](https://zimmermanzimmerman.nl) in Amsterdam, using the publicly available [OIPA API](https://www.oipa.nl/home). The DevTracker code in this repository points to public and private hosted versions of OIPA (see setup instructions).
 
