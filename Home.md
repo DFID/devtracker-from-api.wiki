@@ -22,7 +22,8 @@ In `devtracker.rb`, comment out the Server machine line and uncomment the Develo
 
 Update `baseurl` in the following files.
 
-1. Open up file 'views/layouts/layout.erb' and comment out the following line as below:
+1.
+Open up file 'views/layouts/layout.erb' and comment out the following line as below:
     
     //window.baseUrl = tempGetUrl.protocol + "//" + tempGetUrl.host + "/" + "api/";
     
@@ -30,6 +31,34 @@ Update `baseurl` in the following files.
 at the same time, uncomment the following line as below:
 
     window.baseUrl = 'http://staging-dfid.oipa.nl/api/';
+
+2.
+Open up file 'views/layouts/layout_forms.erb' and comment out the following line as below:
+    
+    //window.baseUrl = tempGetUrl.protocol + "//" + tempGetUrl.host + "/" + "api/";
+    
+
+at the same time, uncomment the following line as below:
+
+    window.baseUrl = 'http://staging-dfid.oipa.nl/api/';
+
+3.
+Open up file 'views/partials/_project_list.html.erb' and comment out the following line as below:
+
+    //window.oipaApiUrl = window.baseUrl;
+
+at the same time, uncomment the following line as below:
+
+    window.oipaApiUrl = "<%= oipa_api_url %>";
+
+4.
+Open up file 'views/search/search.html.erb' and comment out the following line as below:
+
+    //window.oipaApiUrl = window.baseUrl;
+
+at the same time, uncomment the following line as below:
+
+    window.oipaApiUrl = "<%= oipa_api_url %>";
 
 
 
