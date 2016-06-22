@@ -20,6 +20,8 @@ In `devtracker.rb`, comment out the Server machine line and uncomment the Develo
     # Server Machine: set global settings
     #set :oipa_api_url, 'http://127.0.0.1:6081/api/'
 
+    # Update baseurl in the following four files
+
 ## Working practices ##
 Remember to follow the usual [git workflow](https://github.com/DFID/aid-platform-beta/wiki/Git-workflow)
 
