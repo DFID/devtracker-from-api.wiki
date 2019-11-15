@@ -37,6 +37,8 @@ Step 2a: If you already have rbenv and ruby-build, run these commands to update 
 
 Step 3: Install Ruby 2.2.2
 
+> N.B. whilst doing this on a docker ubuntu:bionic box, I needed to do [this](https://github.com/rbenv/rbenv/issues/976#issuecomment-505282397) to make `> rbenv` executable. - @rorads
+
     # On OS X you may need to cd ~/.rbenv/bin to run this
  
     rbenv install 2.2.2  #this may take a few minutes
