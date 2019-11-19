@@ -15,7 +15,7 @@ You will need to redirect the API variable on your dev machine when you first do
 In `devtracker.rb`, comment out the Server machine line and uncomment the Developer machine line as below:
 
     # Developer Machine: set global settings
-    set :oipa_api_url, 'http://dfid-oipa.zz-clients.net/api/'
+    set :oipa_api_url, 'https://devtracker-staging.oipa.nl/api/'
 
     # Server Machine: set global settings
     #set :oipa_api_url, 'http://127.0.0.1:6081/api/'
@@ -31,34 +31,6 @@ Open up file 'views/layouts/layout.erb' and comment out the following line as be
 at the same time, uncomment the following line as below:
 
     window.baseUrl = 'http://staging-dfid.oipa.nl/api/';
-
-2.
-Open up file 'views/layouts/layout_forms.erb' and comment out the following line as below:
-    
-    //window.baseUrl = tempGetUrl.protocol + "//" + tempGetUrl.host + "/" + "api/";
-    
-
-at the same time, uncomment the following line as below:
-
-    window.baseUrl = 'http://staging-dfid.oipa.nl/api/';
-
-3.
-Open up file 'views/partials/_project_list.html.erb' and comment out the following line as below:
-
-    //window.oipaApiUrl = window.baseUrl;
-
-at the same time, uncomment the following line as below:
-
-    window.oipaApiUrl = "<%= oipa_api_url %>";
-
-4.
-Open up file 'views/search/search.html.erb' and comment out the following line as below:
-
-    //window.oipaApiUrl = window.baseUrl;
-
-at the same time, uncomment the following line as below:
-
-    window.oipaApiUrl = "<%= oipa_api_url %>";
 
 
 
