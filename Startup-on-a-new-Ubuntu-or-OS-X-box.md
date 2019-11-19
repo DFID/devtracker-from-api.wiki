@@ -35,13 +35,13 @@ Step 2a: If you already have rbenv and ruby-build, run these commands to update 
     git pull
     cd
 
-Step 3: Install Ruby 2.3.0
+Step 3: Install Ruby 2.2.2
 
 > N.B. whilst doing this on a docker ubuntu:bionic box, I needed to do [this](https://github.com/rbenv/rbenv/issues/976#issuecomment-505282397) to make `> rbenv` executable. - @rorads
 
     # On OS X you may need to cd ~/.rbenv/bin to run this
  
-    rbenv install 2.3.0  #this may take a few minutes
+    rbenv install 2.2.2  #this may take a few minutes
 
 Step 4: Install Devtracker-API from GitHub
 
@@ -50,7 +50,7 @@ Step 4: Install Devtracker-API from GitHub
     cd devtracker-from-api
 
     #set the site to use ruby 2.2.2
-    rbenv local 2.3.0
+    rbenv local 2.2.2
 
     #install the gems from the Gemfile
     gem install bundler
