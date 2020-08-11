@@ -56,6 +56,16 @@ Step 4: Install Devtracker-API from GitHub
     gem install bundler
     bundle install
 
+Step 4.1 (If running on a cloud instance)
+
+Ensure that port 443 is exposed on the cloud machine
+
+Run the following bash command to forward the local DevTracker port:
+
+```sh
+sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 443 -j REDIRECT --to-port 4567
+```
+
 Step 5: Start DevTracker-API
 
 [Edit your devtracker.rb](https://github.com/DFID/devtracker-from-api/wiki#do-this-first-on-a-dev-machine) to use locals
